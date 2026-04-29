@@ -1,0 +1,32 @@
+# 配置中心不同步Key清单
+
+| 配置应用 | Key |
+| --- | --- |
+| UiWebSocket | CacheSetting:PopupCacheEnableFlag |
+| UiWebSocket | CacheSetting:DicCacheEnableFlag |
+| UiWebSocket | CacheSetting:CacheExpireHour |
+| All | Microservice:ServiceName |
+| All | Microservice:ServiceVersion |
+| All | Microservice:TimeOutSeconds |
+| All | Microservice:ListenTimeOut |
+| Inventory | Schedule:DailyBalance:EmailCC |
+| Event | Sync2MiddleDB:ConnStr |
+| Event | Sync2MiddleDB:DBType |
+| Event | Sync2MiddleDB:Enabled |
+| UiWebSocket | DeployementInfo:IsDeployment |
+| UiWebSocket | IsSupCodeTransLog |
+| TM  | Switch:ConnectReturn |
+| SalesObnd | Parameter:SkipInvWhenOBndBatchRevert |
+| Auth | Microservice:InitSetting:DcInited |
+| Auth | Microservice:InitSetting:MenuInited |
+| Auth | Microservice:InitSetting:RFMenuInited |
+| Auth | Microservice:InitSetting:SystemFlagUpdated |
+| All | Microservice:ShelfConfig |
+| All | Microservice:Name |
+| Auth | Microservice:Jwt:TokenExpireMinutes |
+| StockTaking | ParameterSetting:RFStockTakingShowStock |
+| UiWebSocket | Microservice:ReloadSCodeRules |
+| All | Microservice:MaxUIQueryDataCount |
+| Inventory | Schedule:DailyBalance:DcNo |
+| Inventory | Schedule:ReleaseSpaceInOutLock:DcNo |
+| Inventory | Schedule:SpaceInventoryCacheUpdate:DcNo |

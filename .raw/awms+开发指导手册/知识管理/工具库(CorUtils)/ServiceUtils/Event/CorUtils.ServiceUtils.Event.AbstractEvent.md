@@ -1,0 +1,311 @@
+# CorUtils.ServiceUtils.Event.AbstractEvent
+
+﻿
+
+Toggle navigation
+
+![](../logo.svg)
+
+- 
+
+[Show / Hide Table of Contents](#sidetoggle)
+
+# Class AbstractEvent
+
+##### Inheritance
+
+System.Object
+
+AbstractEvent
+
+[BaseEvent](CorUtils.ServiceUtils.Event.BaseEvent.html)
+
+[WmsiEvent](CorUtils.ServiceUtils.Event.WmsiEvent.html)
+
+###### **Namespace**: [CorUtils.ServiceUtils.Event](CorUtils.ServiceUtils.Event.html)
+
+###### **Assembly**: CorUtils.dll
+
+##### Syntax
+
+```
+public abstract class AbstractEvent : INotification
+```
+
+### Constructors
+
+#### AbstractEvent()
+
+##### Declaration
+
+```
+protected AbstractEvent()
+```
+
+### Properties
+
+#### DcNo
+
+仓库编号
+
+##### Declaration
+
+```
+public string DcNo { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### EventCode
+
+操作事件代码
+
+##### Declaration
+
+```
+public int EventCode { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |     |
+
+#### EventName
+
+操作事件，使用标准定义的事件名称
+
+##### Declaration
+
+```
+public string EventName { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### EventSource
+
+事件来源，使用PNS名称
+
+##### Declaration
+
+```
+public string EventSource { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### EventVersion
+
+事件版本号
+
+##### Declaration
+
+```
+public string EventVersion { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### Id
+
+事件ID
+
+##### Declaration
+
+```
+public string Id { get; protected set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### InputType
+
+输入类型
+
+##### Declaration
+
+```
+public string InputType { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### Lang
+
+语系Code
+
+##### Declaration
+
+```
+public string Lang { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### OperationDetails
+
+单据或主档S_ID，多个时以,分割
+
+##### Declaration
+
+```
+public string OperationDetails { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### OperationMemo
+
+自定义操作备注
+
+##### Declaration
+
+```
+public string OperationMemo { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### OperationType
+
+操作类型或方式，使用标准定义的操作类型
+
+##### Declaration
+
+```
+public string OperationType { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### PageName
+
+功能名
+
+##### Declaration
+
+```
+public string PageName { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### PageNameCN
+
+功能描述
+
+##### Declaration
+
+```
+public string PageNameCN { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### Timestamp
+
+事件时间
+
+##### Declaration
+
+```
+public DateTime Timestamp { get; protected set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| DateTime |     |
+
+#### UserIdentifier
+
+操作用户
+
+##### Declaration
+
+```
+public string UserIdentifier { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+### Extension Methods
+
+[ObjectExtensions.DeepClone(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone_System_Object_)
+
+[ObjectExtensions.DeepClone&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone__1___0_)
+
+[ObjectExtensions.IsNullOrEmpty&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsNullOrEmpty__1___0_)
+
+[ObjectExtensions.IfNull&lt;T&gt;(T, T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IfNull__1___0___0_)
+
+[ObjectExtensions.ToJsonString(Object, JsonSerializerSettings)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ToJsonString_System_Object_Newtonsoft_Json_JsonSerializerSettings_)
+
+[ObjectExtensions.ReferenceEquals(Object, Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ReferenceEquals_System_Object_System_Object_)
+
+[ObjectExtensions.IsDefaultValue(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsDefaultValue_System_Object_)
+
+[ObjectExtensions.Next&lt;T1, T2&gt;(T1, Func&lt;T1, T2&gt;)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_Next__2___0_System_Func___0___1__)
+
+[GenericTypeExtensions.GetGenericTypeName(Object)](CorUtils.CommonUtils.Extensions.GenericTypeExtensions.html#CorUtils_CommonUtils_Extensions_GenericTypeExtensions_GetGenericTypeName_System_Object_)
+
+- 
+
+##### In This Article
+
+[Back to top](#top) Generated by **DocFX**

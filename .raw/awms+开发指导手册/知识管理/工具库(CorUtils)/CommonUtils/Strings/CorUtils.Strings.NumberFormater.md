@@ -1,0 +1,289 @@
+# CorUtils.Strings.NumberFormater
+
+﻿
+
+Toggle navigation
+
+![](../logo.svg)
+
+- 
+
+[Show / Hide Table of Contents](#sidetoggle)
+
+# Class NumberFormater
+
+数制格式化器
+
+##### Inheritance
+
+System.Object
+
+NumberFormater
+
+##### Inherited Members
+
+System.Object.Equals(System.Object)
+
+System.Object.Equals(System.Object, System.Object)
+
+System.Object.GetHashCode()
+
+System.Object.GetType()
+
+System.Object.MemberwiseClone()
+
+System.Object.ReferenceEquals(System.Object, System.Object)
+
+###### **Namespace**: [CorUtils.Strings](CorUtils.Strings.html)
+
+###### **Assembly**: CorUtils.dll
+
+##### Syntax
+
+```
+public class NumberFormater
+```
+
+### Constructors
+
+#### NumberFormater()
+
+数制格式化器
+
+##### Declaration
+
+```
+public NumberFormater()
+```
+
+#### NumberFormater(Byte, Byte)
+
+数制格式化器
+
+##### Declaration
+
+```
+public NumberFormater(byte base, byte offset = 0)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Byte | base | 进制  |
+| System.Byte | offset | 起始值偏移 |
+
+#### NumberFormater(String, Byte)
+
+数制格式化器
+
+##### Declaration
+
+```
+public NumberFormater(string characters, byte offset = 0)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | characters | 符号集 |
+| System.Byte | offset | 起始值偏移 |
+
+### Properties
+
+#### Length
+
+进制长度
+
+##### Declaration
+
+```
+public int Length { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |     |
+
+### Methods
+
+#### FromString(String)
+
+指定字符串转换为指定进制的数字形式
+
+##### Declaration
+
+```
+public long FromString(string str)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | str |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int64 |     |
+
+#### FromStringBig(String)
+
+指定字符串转换为指定进制的大数形式
+
+##### Declaration
+
+```
+public BigInteger FromStringBig(string str)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | str |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Numerics.BigInteger |     |
+
+#### ToChineseMoney(Double)
+
+数字转中文金额大写
+
+##### Declaration
+
+```
+public static string ToChineseMoney(double number)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Double | number | 22.22 |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### ToChineseNumber(Double)
+
+转换为中文数字格式
+
+##### Declaration
+
+```
+public static string ToChineseNumber(double num)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Double | num | 123.45 |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### ToString()
+
+Returns a string that represents the current object.
+
+##### Declaration
+
+```
+public override string ToString()
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | A string that represents the current object. |
+
+##### Overrides
+
+System.Object.ToString()
+
+#### ToString(Int64)
+
+数字转换为指定的进制形式字符串
+
+##### Declaration
+
+```
+public string ToString(long number)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Int64 | number |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### ToString(BigInteger)
+
+数字转换为指定的进制形式字符串
+
+##### Declaration
+
+```
+public string ToString(BigInteger number)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Numerics.BigInteger | number |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+### Extension Methods
+
+[ObjectExtensions.DeepClone(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone_System_Object_)
+
+[ObjectExtensions.DeepClone&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone__1___0_)
+
+[ObjectExtensions.IsNullOrEmpty&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsNullOrEmpty__1___0_)
+
+[ObjectExtensions.IfNull&lt;T&gt;(T, T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IfNull__1___0___0_)
+
+[ObjectExtensions.ToJsonString(Object, JsonSerializerSettings)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ToJsonString_System_Object_Newtonsoft_Json_JsonSerializerSettings_)
+
+[ObjectExtensions.ReferenceEquals(Object, Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ReferenceEquals_System_Object_System_Object_)
+
+[ObjectExtensions.IsDefaultValue(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsDefaultValue_System_Object_)
+
+[ObjectExtensions.Next&lt;T1, T2&gt;(T1, Func&lt;T1, T2&gt;)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_Next__2___0_System_Func___0___1__)
+
+[GenericTypeExtensions.GetGenericTypeName(Object)](CorUtils.CommonUtils.Extensions.GenericTypeExtensions.html#CorUtils_CommonUtils_Extensions_GenericTypeExtensions_GetGenericTypeName_System_Object_)
+
+- 
+
+##### In This Article
+
+[Back to top](#top) Generated by **DocFX**

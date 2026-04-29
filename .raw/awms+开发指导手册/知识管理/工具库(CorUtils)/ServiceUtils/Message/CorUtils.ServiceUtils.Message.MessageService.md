@@ -1,0 +1,227 @@
+# CorUtils.ServiceUtils.Message.MessageService
+
+﻿
+
+Toggle navigation
+
+![](../logo.svg)
+
+- 
+
+[Show / Hide Table of Contents](#sidetoggle)
+
+# Class MessageService
+
+MessageService 最新20位编码
+
+##### Inheritance
+
+System.Object
+
+MessageService
+
+##### Implements
+
+[IMessageService](CorUtils.ServiceUtils.Message.IMessageService.html)
+
+##### Inherited Members
+
+System.Object.Equals(System.Object)
+
+System.Object.Equals(System.Object, System.Object)
+
+System.Object.GetHashCode()
+
+System.Object.GetType()
+
+System.Object.MemberwiseClone()
+
+System.Object.ReferenceEquals(System.Object, System.Object)
+
+System.Object.ToString()
+
+###### **Namespace**: [CorUtils.ServiceUtils.Message](CorUtils.ServiceUtils.Message.html)
+
+###### **Assembly**: CorUtils.dll
+
+##### Syntax
+
+```
+public class MessageService : IMessageService
+```
+
+### Methods
+
+#### GetButtonDesc(String, String)
+
+获取按钮的多语系文本
+
+##### Declaration
+
+```
+public string GetButtonDesc(string buttonSeq, string lang)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | buttonSeq |     |
+| System.String | lang |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### GetColumnDesc(String, String)
+
+获取Column的多语系文本
+
+##### Declaration
+
+```
+public string GetColumnDesc(string columnSeq, string lang)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | columnSeq |     |
+| System.String | lang |     |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |     |
+
+#### GetDefaultMessageDesc(String, String, String)
+
+获取默认的消息
+
+##### Declaration
+
+```
+public string GetDefaultMessageDesc(string operationCode, string msgSeq, string lang)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | operationCode | 功能编号：0401 |
+| System.String | msgSeq |     |
+| System.String | lang | 语系：0/1/2 |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | 消息内容 |
+
+#### GetMessageById(String, String, String)
+
+根据messageID从Redis的systemdictionary缓存取得对应的中文释义 systemdictionary用于消息提示的各语系显示内容设定
+
+##### Declaration
+
+```
+public string GetMessageById(string messageID, string lang, string indtno)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | messageID | 消息ID |
+| System.String | lang | 语系  |
+| System.String | indtno | 业态  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | 对应语系和业态的释义 |
+
+#### GetMessageDesc(String, String, String, String)
+
+获取消息对应的同一消息
+
+##### Declaration
+
+```
+public string GetMessageDesc(string operationCode, string msgSeq, string lang, string synonymCode)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | operationCode | 功能编号：0401 |
+| System.String | msgSeq |     |
+| System.String | lang | 语系：0/1/2 |
+| System.String | synonymCode | 同义词：00/01/02 |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | 消息内容 |
+
+#### GetMessagesByIdList(List&lt;String&gt;, String, String, String)
+
+根据messageIdList获取所有的中文释义:以separtor分隔
+
+##### Declaration
+
+```
+public string GetMessagesByIdList(List<string> messageIdList, string separtor, string lang, string indtno)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| List&lt;System.String&gt; | messageIdList | 消息IDList |
+| System.String | separtor | 消息分隔符 |
+| System.String | lang | 语系  |
+| System.String | indtno | 业态  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | 以separtor分隔汇总过消息 |
+
+### Implements
+
+[IMessageService](CorUtils.ServiceUtils.Message.IMessageService.html)
+
+### Extension Methods
+
+[ObjectExtensions.DeepClone(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone_System_Object_)
+
+[ObjectExtensions.DeepClone&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_DeepClone__1___0_)
+
+[ObjectExtensions.IsNullOrEmpty&lt;T&gt;(T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsNullOrEmpty__1___0_)
+
+[ObjectExtensions.IfNull&lt;T&gt;(T, T)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IfNull__1___0___0_)
+
+[ObjectExtensions.ToJsonString(Object, JsonSerializerSettings)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ToJsonString_System_Object_Newtonsoft_Json_JsonSerializerSettings_)
+
+[ObjectExtensions.ReferenceEquals(Object, Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_ReferenceEquals_System_Object_System_Object_)
+
+[ObjectExtensions.IsDefaultValue(Object)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_IsDefaultValue_System_Object_)
+
+[ObjectExtensions.Next&lt;T1, T2&gt;(T1, Func&lt;T1, T2&gt;)](CorUtils.ObjectExtensions.html#CorUtils_ObjectExtensions_Next__2___0_System_Func___0___1__)
+
+[GenericTypeExtensions.GetGenericTypeName(Object)](CorUtils.CommonUtils.Extensions.GenericTypeExtensions.html#CorUtils_CommonUtils_Extensions_GenericTypeExtensions_GetGenericTypeName_System_Object_)
+
+- 
+
+##### In This Article
+
+[Back to top](#top) Generated by **DocFX**
