@@ -4,17 +4,14 @@ title: "Concepts Index"
 created: 2026-04-29
 updated: 2026-04-29
 tags: [meta, index, concepts]
-status: seed
+status: developing
 ---
 
 # 概念索引
 
-> [!gap] 待填充
+## 架构概念
 
-## 设计模式
-
-- (待填充)
-
-## 框架概念
-
-- (待填充)
+- [[PetriNet 工作流引擎]]
+- [[DDD 领域驱动设计]]
+- [[CQRS 架构]]
+- [[Command-Validator-Handler 模式]]
