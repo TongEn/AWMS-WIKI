@@ -1,0 +1,45 @@
+{
+  "sources": {
+    ".raw/awms+公版开发文档/": {
+      "hash": "batch-2026-04-29",
+      "ingested_at": "2026-04-29",
+      "pages_created": [
+        "wiki/sources/公版开发文档.md",
+        "wiki/modules/Backend Services Index.md",
+        "wiki/modules/Auth Service.md",
+        "wiki/modules/Party Service.md",
+        "wiki/modules/Product Service.md",
+        "wiki/modules/Inventory Service.md",
+        "wiki/modules/PurchaseIBnd Service.md",
+        "wiki/modules/SalesOBnd Service.md",
+        "wiki/modules/Misc Service.md",
+        "wiki/modules/Process Service.md",
+        "wiki/modules/ReturnIBnd Service.md",
+        "wiki/modules/StockTaking Service.md",
+        "wiki/modules/Charge Service.md",
+        "wiki/modules/Config Service.md",
+        "wiki/concepts/PetriNet 工作流引擎.md",
+        "wiki/concepts/DDD 领域驱动设计.md",
+        "wiki/concepts/CQRS 架构.md",
+        "wiki/concepts/Command-Validator-Handler 模式.md"
+      ],
+      "pages_updated": [
+        "wiki/domains/AWMS System Overview.md",
+        "wiki/domains/Architecture Overview.md",
+        "wiki/domains/Tech Stack.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/hot.md",
+        "wiki/overview.md"
+      ]
+    },
+    ".raw/awms+开发指导手册/": {
+      "hash": "batch-2026-04-29",
+      "ingested_at": "2026-04-29",
+      "pages_created": [
+        "wiki/sources/开发指导手册.md"
+      ],
+      "pages_updated": []
+    }
+  }
+}
