@@ -4,14 +4,23 @@ title: "Modules Index"
 created: 2026-04-29
 updated: 2026-04-29
 tags: [meta, index, modules]
-status: seed
+status: developing
 ---
 
 # 模块索引
 
-> [!gap] 待填充
-> 摄入代码后，每个主要模块/服务将在此处建立对应页面。
+## 微服务
 
-## 模块列表
-
-- (待填充)
+- [[Backend Services Index]]
+- [[Auth Service]]
+- [[Party Service]]
+- [[Product Service]]
+- [[Inventory Service]]
+- [[PurchaseIBnd Service]]
+- [[SalesOBnd Service]]
+- [[Misc Service]]
+- [[Process Service]]
+- [[ReturnIBnd Service]]
+- [[StockTaking Service]]
+- [[Charge Service]]
+- [[Config Service]]
